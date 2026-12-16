@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G Tejashwini | Software &amp; AI/ML Engineer Portfolio</title>
+  <meta name="description" content="Portfolio of G Tejashwini — Final-year Computer Science Engineering (Artificial Intelligence) student at Ballari Institute of Technology and Management. Skilled in Python, C, C++, Machine Learning, Deep Learning, Computer Vision (YOLO26, OpenCV, CNN), FastAPI, Flask, SQL, and AWS." />
+  <meta name="keywords" content="G Tejashwini, Computer Science Engineering, Artificial Intelligence, Software Engineer, AI/ML Engineer, Data Analytics, Python, C, C++, NumPy, Pandas, Matplotlib, Power BI, FastAPI, Flask, REST APIs, HTML, CSS, SQL, SQLite, AWS, EC2, S3, Cloud Foundations, AWS Certified Cloud Practitioner, CLF-C02, YOLO26, OpenCV, CNN, Git, Agile" />
+  <meta name="author" content="G Tejashwini" />
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="./style.css" />
+
+  <!-- Structured Data (JSON-LD) for ATS & Search Parsers -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "G Tejashwini",
+    "jobTitle": "Computer Science Engineering (Artificial Intelligence) Student | Aspiring Software & AI/ML Engineer",
+    "email": "mailto:gondenurtejy2005@gmail.com",
+    "telephone": "+91-8123096769",
+    "url": "https://linkedin.com/in/g-tejashwini-77a753393",
+    "sameAs": [
+      "https://linkedin.com/in/g-tejashwini-77a753393"
+    ],
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Ballari Institute of Technology and Management"
+    },
+    "knowsAbout": [
+      "Python", "C", "C++", "Machine Learning", "Deep Learning",
+      "Computer Vision", "YOLO26", "OpenCV", "CNN", "NumPy",
+      "Pandas", "Matplotlib", "Power BI", "FastAPI", "Flask",
+      "REST APIs", "HTML", "CSS", "SQL", "SQLite", "AWS",
+      "EC2", "S3", "AWS Cloud Foundations",
+      "AWS Certified Cloud Practitioner", "CLF-C02", "Git", "Agile"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Sticky Top Navigation -->
+  <header class="site-header" id="top">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">GT</span>
+        <span class="brand-name">G Tejashwini</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#summary" class="nav-link active">Summary</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li>
+          <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch color theme" title="Toggle Light/Dark Mode">
+            &#9788;
+          </button>
+        </li>
+        <li>
+          <a href="tejashwini_resume.pdf.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+            View Resume
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero / Professional Summary Section -->
+    <section class="hero" id="summary" aria-labelledby="hero-heading">
+      <div class="container hero-layout">
+        <div class="hero-main">
+          <div class="availability-tag">
+            <span class="status-dot" aria-hidden="true"></span>
+            Open to Internship &amp; Graduate Trainee Roles (Software Engineering, AI/ML, Data Analytics)
+          </div>
+
+          <h1 id="hero-heading">G Tejashwini</h1>
+          <p class="hero-role">
+            Computer Science Engineering (Artificial Intelligence) Student &bull; Aspiring Software &amp; AI/ML Engineer
+          </p>
+
+          <p class="hero-bio">
+            Final year CSE (AI) student with hands-on experience in <strong>machine learning, deep learning, computer vision, and backend development</strong>. Proficient in <strong>Python, SQL, and AWS</strong>, having built a YOLO-based accident detection system and a CNN-based waste classification web application. Seeking an internship or Graduate Trainee role (software engineering, AI/ML, or data analytics).
+          </p>
+
+          <div class="hero-cta">
+            <a href="tejashwini_resume.pdf.pdf" download="G_Tejashwini_Resume.pdf" class="btn btn-primary">
+              Download Resume (PDF)
+            </a>
+            <a href="#projects" class="btn btn-secondary">Explore Projects</a>
+            <a href="https://linkedin.com/in/g-tejashwini-77a753393" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+              LinkedIn Profile &nearr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Executive Snapshot Card (Clean, Recruiter-Ready, Zero Distractions) -->
+        <aside class="profile-card" aria-label="Candidate Snapshot">
+          <div class="profile-card-header">
+            <span class="mono-label">CANDIDATE OVERVIEW</span>
+            <span class="verified-chip">ATS Verified</span>
+          </div>
+
+          <dl class="snapshot-list">
+            <div class="snapshot-row">
+              <dt>Degree</dt>
+              <dd>B.E. CSE (Artificial Intelligence)</dd>
+            </div>
+            <div class="snapshot-row">
+              <dt>Institution</dt>
+              <dd>Ballari Institute of Technology &amp; Management</dd>
+            </div>
+            <div class="snapshot-row">
+              <dt>Academic Score</dt>
+              <dd>CGPA: 7.82 / 10 (Expected 2027)</dd>
+            </div>
+            <div class="snapshot-row">
+              <dt>Cloud Credential</dt>
+              <dd>AWS Certified Cloud Practitioner (CLF-C02)</dd>
+            </div>
+            <div class="snapshot-row">
+              <dt>Core Stack</dt>
+              <dd>Python, YOLO26, OpenCV, CNN, FastAPI, Flask, SQL, AWS</dd>
+            </div>
+          </dl>
+
+          <div class="profile-card-footer">
+            <a href="mailto:gondenurtejy2005@gmail.com" class="snapshot-link">gondenurtejy2005@gmail.com</a>
+            <span class="divider">&bull;</span>
+            <a href="tel:8123096769" class="snapshot-link">8123096769</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="section section-surface" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Technical Skills</span>
+          <h2 id="skills-heading">Core Technologies &amp; Engineering Tools</h2>
+          <p>Categorized for rapid recruiter review and accurate Applicant Tracking System (ATS) keyword indexing.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card skill-box">
+            <h3>Programming Languages</h3>
+            <ul class="pill-list">
+              <li>Python</li>
+              <li>C</li>
+              <li>C++</li>
+            </ul>
+          </article>
+
+          <article class="card skill-box">
+            <h3>AI, Deep Learning &amp; Computer Vision</h3>
+            <ul class="pill-list">
+              <li>Machine Learning</li>
+              <li>Deep Learning</li>
+              <li>YOLO26</li>
+              <li>OpenCV</li>
+              <li>CNN</li>
+            </ul>
+          </article>
+
+          <article class="card skill-box">
+            <h3>Data Analysis &amp; Visualization</h3>
+            <ul class="pill-list">
+              <li>NumPy</li>
+              <li>Pandas</li>
+              <li>Matplotlib</li>
+              <li>Power BI</li>
+            </ul>
+          </article>
+
+          <article class="card skill-box">
+            <h3>Web &amp; Backend</h3>
+            <ul class="pill-list">
+              <li>FastAPI</li>
+              <li>Flask</li>
+              <li>REST APIs</li>
+              <li>HTML</li>
+              <li>CSS</li>
+            </ul>
+          </article>
+
+          <article class="card skill-box">
+            <h3>Databases &amp; Cloud</h3>
+            <ul class="pill-list">
+              <li>SQL</li>
+              <li>SQLite</li>
+              <li>AWS EC2</li>
+              <li>AWS S3</li>
+              <li>AWS Cloud Foundations</li>
+            </ul>
+          </article>
+
+          <article class="card skill-box">
+            <h3>Tools &amp; Practices</h3>
+            <ul class="pill-list">
+              <li>Git</li>
+              <li>Agile</li>
+              <li>Team Collaboration</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-head row-head">
+          <div>
+            <span class="section-tag">Projects</span>
+            <h2 id="projects-heading">Featured Engineering Projects</h2>
+            <p>End-to-end computer vision, deep learning, and backend web applications.</p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by domain">
+            <button type="button" class="filter-btn active" data-filter="all">All Projects</button>
+            <button type="button" class="filter-btn" data-filter="cv">Computer Vision</button>
+            <button type="button" class="filter-btn" data-filter="dl">Deep Learning</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: ResQX -->
+          <article class="card project-card" data-category="cv">
+            <div class="project-header">
+              <span class="project-badge">Major Project &bull; Team of 4</span>
+              <span class="project-type">Computer Vision &amp; Backend</span>
+            </div>
+
+            <h3>ResQX: Smart Accident Detection and Rescue System</h3>
+
+            <ul class="project-points">
+              <li>Developed an AI system that detects road accidents from live CCTV/webcam feeds and uploaded images and videos, using <strong>YOLO26</strong> for vehicle detection and classification and <strong>OpenCV</strong> for frame processing.</li>
+              <li>Implemented vehicle tracking across frames to flag collisions and abnormal movement, with a confidence score for each detection.</li>
+              <li>Built a <strong>FastAPI</strong> and <strong>SQLite</strong> backend with a web dashboard (login, image/video/live detection, incident history) and instant alerts with GPS location and map link.</li>
+            </ul>
+
+            <div class="tech-footer">
+              <span class="tech-label">Tech Stack:</span>
+              <div class="tech-chips">
+                <span>Python</span>
+                <span>YOLO26</span>
+                <span>OpenCV</span>
+                <span>FastAPI</span>
+                <span>Uvicorn</span>
+                <span>SQLite</span>
+                <span>REST APIs</span>
+                <span>HTML</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: EcoVision -->
+          <article class="card project-card" data-category="dl">
+            <div class="project-header">
+              <span class="project-badge">AI Web Application</span>
+              <span class="project-type">Deep Learning &amp; Full-Stack</span>
+            </div>
+
+            <h3>EcoVision: AI-Based Waste Classification System</h3>
+
+            <ul class="project-points">
+              <li>Built a web application that classifies uploaded waste images using a <strong>Convolutional Neural Network (CNN)</strong>.</li>
+              <li>Presented the predicted waste category with recyclability information and disposal recommendations.</li>
+              <li>Developed the <strong>Flask</strong> backend and <strong>HTML/CSS</strong> frontend, with <strong>SQLite</strong> storage for classification history.</li>
+            </ul>
+
+            <div class="tech-footer">
+              <span class="tech-label">Tech Stack:</span>
+              <div class="tech-chips">
+                <span>Python</span>
+                <span>CNN</span>
+                <span>NumPy</span>
+                <span>Flask</span>
+                <span>SQLite</span>
+                <span>HTML</span>
+                <span>CSS</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Achievements Section -->
+    <section class="section section-surface" id="certifications" aria-labelledby="cert-heading">
+      <div class="container split-grid">
+        <div>
+          <div class="section-head left">
+            <span class="section-tag">Certifications</span>
+            <h2 id="cert-heading">Certifications &amp; Internships</h2>
+          </div>
+
+          <ul class="record-list">
+            <li class="card record-card accent-border">
+              <div class="record-top">
+                <h3>AWS Certified Cloud Practitioner (CLF-C02)</h3>
+                <span class="record-tag">Certified</span>
+              </div>
+              <p class="record-org">Amazon Web Services (AWS)</p>
+            </li>
+
+            <li class="card record-card">
+              <div class="record-top">
+                <h3>Virtual Internship on AWS Cloud Computing</h3>
+                <span class="record-tag">Internship</span>
+              </div>
+              <p class="record-org">SmartBridge</p>
+            </li>
+
+            <li class="card record-card">
+              <div class="record-top">
+                <h3>Python Programming Internship</h3>
+                <span class="record-tag">Internship</span>
+              </div>
+              <p class="record-org">EZTS Training &amp; Technology</p>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="section-head left">
+            <span class="section-tag">Achievements &amp; Activities</span>
+            <h2 id="ach-heading">Hackathons &amp; Leadership</h2>
+          </div>
+
+          <ul class="record-list">
+            <li class="card record-card accent-border">
+              <div class="record-top">
+                <h3>Smart India Hackathon (SIH)</h3>
+                <span class="record-tag">Shortlisted</span>
+              </div>
+              <p class="record-org">Shortlisted in the internal round of Smart India Hackathon (SIH).</p>
+            </li>
+
+            <li class="card record-card">
+              <div class="record-top">
+                <h3>Rapid Prototyping &amp; Hackathons</h3>
+                <span class="record-tag">Builder</span>
+              </div>
+              <p class="record-org">Built functional prototypes under time constraints across multiple hackathons and technical events.</p>
+            </li>
+
+            <li class="card record-card">
+              <div class="record-top">
+                <h3>College Cultural Anchor &amp; Dancer</h3>
+                <span class="record-tag">Leadership</span>
+              </div>
+              <p class="record-org">Dancer and anchor at college cultural events; strong communication and adaptability.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education" aria-labelledby="edu-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Education</span>
+          <h2 id="edu-heading">Academic Background</h2>
+        </div>
+
+        <article class="card edu-box">
+          <div class="edu-info">
+            <h3>Bachelor of Engineering, Computer Science Engineering (Artificial Intelligence)</h3>
+            <p class="edu-college">Ballari Institute of Technology and Management</p>
+          </div>
+          <div class="edu-stats">
+            <span class="edu-year">Expected 2027</span>
+            <span class="edu-grade">CGPA: 7.82 / 10</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-surface" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="card contact-panel">
+          <span class="section-tag">Contact</span>
+          <h2 id="contact-heading">Let’s Connect</h2>
+          <p class="contact-sub">
+            Seeking an internship or Graduate Trainee role in Software Engineering, AI/ML, or Data Analytics.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-tile">
+              <span class="tile-label">Phone</span>
+              <a href="tel:8123096769" class="tile-value">8123096769</a>
+              <button type="button" class="copy-btn" data-copy="8123096769">Copy Number</button>
+            </div>
+
+            <div class="contact-tile">
+              <span class="tile-label">Email</span>
+              <a href="mailto:gondenurtejy2005@gmail.com" class="tile-value">gondenurtejy2005@gmail.com</a>
+              <button type="button" class="copy-btn" data-copy="gondenurtejy2005@gmail.com">Copy Email</button>
+            </div>
+
+            <div class="contact-tile">
+              <span class="tile-label">LinkedIn</span>
+              <a href="https://linkedin.com/in/g-tejashwini-77a753393" target="_blank" rel="noopener noreferrer" class="tile-value">
+                linkedin.com/in/g-tejashwini-77a753393
+              </a>
+              <a href="https://linkedin.com/in/g-tejashwini-77a753393" target="_blank" rel="noopener noreferrer" class="copy-btn">
+                Open LinkedIn &nearr;
+              </a>
+            </div>
+          </div>
+
+          <div class="resume-bar">
+            <div class="resume-bar-text">
+              <strong>ATS-Ready Resume PDF</strong>
+              <span>Download the complete single-page resume for recruitment portals and hiring teams.</span>
+            </div>
+            <a href="tejashwini_resume.pdf.pdf" download="G_Tejashwini_Resume.pdf" class="btn btn-primary">
+              Download PDF
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <p>&copy; <span id="year"></span> G Tejashwini &bull; Computer Science Engineering (AI)</p>
+      <a href="#top" class="top-link">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
