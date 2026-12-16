@@ -323,20 +323,40 @@
     .profile-identity {
       display: inline-flex;
       align-items: center;
-      gap: 0.7rem;
+      gap: 0.95rem;
+    }
+
+    .profile-photo-box {
+      position: relative;
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 2px solid var(--primary);
+      background: var(--bg);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
     }
 
     .profile-avatar {
-      width: 46px;
-      height: 46px;
-      border-radius: 50%;
+      width: 100%;
+      height: 100%;
       object-fit: cover;
       object-position: top center;
-      border: 2px solid var(--primary);
+      display: block;
     }
 
     .profile-avatar.photo-hidden {
       display: none;
+    }
+
+    .photo-fallback {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--primary);
     }
 
     .mono-label {
@@ -973,8 +993,17 @@
         <aside class="profile-card" aria-label="Candidate Snapshot">
           <div class="profile-card-header">
             <div class="profile-identity">
-              <!-- Save your photo as "profile.jpg" in your portfolio folder (or update src="./..." to match your filename) -->
-              <img src="./profile.jpg" alt="G Tejashwini" class="profile-avatar photo-hidden" id="profileAvatar" onload="this.classList.remove('photo-hidden')" onerror="this.classList.add('photo-hidden')" />
+              <div class="profile-photo-box">
+                <img
+                  src="./profile.jpg"
+                  alt="G Tejashwini profile photo"
+                  class="profile-avatar photo-hidden"
+                  id="profileAvatar"
+                  onload="this.classList.remove('photo-hidden'); document.getElementById('photoFallback').style.display='none';"
+                  onerror="this.classList.add('photo-hidden'); document.getElementById('photoFallback').style.display='inline';"
+                />
+                <span class="photo-fallback" id="photoFallback">GT</span>
+              </div>
               <span class="mono-label">CANDIDATE OVERVIEW</span>
             </div>
             <span class="verified-chip">ATS Verified</span>
@@ -1176,12 +1205,12 @@
           </div>
 
           <ul class="record-list">
-            <li class="card record-card accent-border">
+            <li class="card record-card">
               <div class="record-top">
                 <h3>AWS Certified Cloud Practitioner (CLF-C02)</h3>
-                <span class="record-tag">Certified</span>
+                <span class="record-tag">AWS</span>
               </div>
-              <p class="record-org">Amazon Web Services (AWS)</p>
+              <p class="record-org">Amazon Web Services</p>
             </li>
 
             <li class="card record-card">
@@ -1204,80 +1233,58 @@
 
         <div>
           <div class="section-head left">
-            <span class="section-tag">Achievements &amp; Activities</span>
-            <h2 id="ach-heading">Hackathons &amp; Leadership</h2>
+            <span class="section-tag">Achievements</span>
+            <h2 id="ach-heading">Achievements &amp; Activities</h2>
           </div>
 
           <ul class="record-list">
             <li class="card record-card accent-border">
               <div class="record-top">
-                <h3>Smart India Hackathon (SIH)</h3>
-                <span class="record-tag">Shortlisted</span>
+                <h3>Smart India Hackathon (SIH) — Internal Round Shortlist</h3>
+                <span class="record-tag">Hackathon</span>
               </div>
-              <p class="record-org">Shortlisted in the internal round of Smart India Hackathon (SIH).</p>
+              <p class="record-org">Shortlisted in the internal round for technical problem-solving and prototype design.</p>
             </li>
 
             <li class="card record-card">
               <div class="record-top">
-                <h3>Rapid Prototyping &amp; Hackathons</h3>
-                <span class="record-tag">Builder</span>
+                <h3>Hackathons &amp; Technical Events</h3>
+                <span class="record-tag">Prototyping</span>
               </div>
               <p class="record-org">Built functional prototypes under time constraints across multiple hackathons and technical events.</p>
             </li>
 
             <li class="card record-card">
               <div class="record-top">
-                <h3>College Cultural Anchor &amp; Dancer</h3>
+                <h3>Cultural Events — Dancer &amp; Anchor</h3>
                 <span class="record-tag">Leadership</span>
               </div>
-              <p class="record-org">Dancer and anchor at college cultural events; strong communication and adaptability.</p>
+              <p class="record-org">Active participant at college cultural events with strong communication and adaptability.</p>
             </li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- Education Section (B.E., 12th, and 10th) -->
+    <!-- Education Section -->
     <section class="section" id="education" aria-labelledby="edu-heading">
       <div class="container">
         <div class="section-head">
           <span class="section-tag">Education</span>
           <h2 id="edu-heading">Academic Background</h2>
-          <p>Undergraduate degree along with Class XII and Class X academic records.</p>
+          <p>Computer Science Engineering specializing in Artificial Intelligence.</p>
         </div>
 
         <div class="edu-stack">
-          <article class="card edu-box">
+          <div class="card edu-box">
             <div class="edu-info">
-              <h3>Bachelor of Engineering, Computer Science Engineering (Artificial Intelligence)</h3>
+              <h3>Bachelor of Engineering — Computer Science Engineering (Artificial Intelligence)</h3>
               <p class="edu-college">Ballari Institute of Technology and Management</p>
             </div>
             <div class="edu-stats">
               <span class="edu-year">Expected 2027</span>
               <span class="edu-grade">CGPA: 7.82 / 10</span>
             </div>
-          </article>
-
-          <div class="edu-subgrid">
-            <article class="card edu-box edu-compact">
-              <div class="edu-info">
-                <h3>Class XII (12th Grade)</h3>
-                <p class="edu-college">Pre-University / Senior Secondary Education</p>
-              </div>
-              <div class="edu-stats">
-                <span class="edu-grade">85%</span>
-              </div>
-            </article>
-
-            <article class="card edu-box edu-compact">
-              <div class="edu-info">
-                <h3>Class X (10th Grade)</h3>
-                <p class="edu-college">Secondary School Education</p>
-              </div>
-              <div class="edu-stats">
-                <span class="edu-grade">94.72%</span>
-              </div>
-            </article>
           </div>
         </div>
       </div>
@@ -1288,22 +1295,22 @@
       <div class="container">
         <div class="card contact-panel">
           <span class="section-tag">Contact</span>
-          <h2 id="contact-heading">Let’s Connect</h2>
+          <h2 id="contact-heading">Get In Touch</h2>
           <p class="contact-sub">
-            Seeking an internship or Graduate Trainee role in Software Engineering, AI/ML, or Data Analytics.
+            Available for Software Engineer, AI/ML Engineer, Data Analytics, and Graduate Trainee roles or internships.
           </p>
 
           <div class="contact-cards">
             <div class="contact-tile">
-              <span class="tile-label">Phone</span>
-              <a href="tel:8123096769" class="tile-value">8123096769</a>
-              <button type="button" class="copy-btn" data-copy="8123096769">Copy Number</button>
-            </div>
-
-            <div class="contact-tile">
               <span class="tile-label">Email</span>
               <a href="mailto:gondenurtejy2005@gmail.com" class="tile-value">gondenurtejy2005@gmail.com</a>
               <button type="button" class="copy-btn" data-copy="gondenurtejy2005@gmail.com">Copy Email</button>
+            </div>
+
+            <div class="contact-tile">
+              <span class="tile-label">Phone</span>
+              <a href="tel:8123096769" class="tile-value">8123096769</a>
+              <button type="button" class="copy-btn" data-copy="8123096769">Copy Phone</button>
             </div>
 
             <div class="contact-tile">
@@ -1312,18 +1319,18 @@
                 linkedin.com/in/g-tejashwini-77a753393
               </a>
               <a href="https://linkedin.com/in/g-tejashwini-77a753393" target="_blank" rel="noopener noreferrer" class="copy-btn">
-                Open LinkedIn &nearr;
+                Open Profile &nearr;
               </a>
             </div>
           </div>
 
           <div class="resume-bar">
             <div class="resume-bar-text">
-              <strong>ATS-Ready Resume PDF</strong>
-              <span>Download the complete single-page resume for recruitment portals and hiring teams.</span>
+              <strong>Download Resume PDF</strong>
+              <span>Includes complete project details, certifications, and skills for ATS and hiring teams.</span>
             </div>
             <a href="tejashwini_resume.pdf.pdf" download="G_Tejashwini_Resume.pdf" class="btn btn-primary">
-              Download PDF
+              Download Resume
             </a>
           </div>
         </div>
@@ -1333,11 +1340,68 @@
 
   <footer class="site-footer">
     <div class="container footer-flex">
-      <p>&copy; <span id="year"></span> G Tejashwini &bull; Computer Science Engineering (AI)</p>
+      <p>&copy; <span id="year">2026</span> G Tejashwini. All rights reserved.</p>
       <a href="#top" class="top-link">Back to top &uarr;</a>
     </div>
   </footer>
 
   <script src="./script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const yearEl = document.getElementById('year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      const navToggle = document.getElementById('navToggle');
+      const navLinks = document.getElementById('navLinks');
+      if (navToggle && navLinks) {
+        navToggle.addEventListener('click', () => {
+          const open = navLinks.classList.toggle('open');
+          navToggle.setAttribute('aria-expanded', String(open));
+        });
+        navLinks.querySelectorAll('a').forEach((a) => {
+          a.addEventListener('click', () => {
+            navLinks.classList.remove('open');
+            navToggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      const themeToggle = document.getElementById('themeToggle');
+      const htmlEl = document.documentElement;
+      if (themeToggle) {
+        themeToggle.addEventListener('click', () => {
+          const next = htmlEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+          htmlEl.setAttribute('data-theme', next);
+        });
+      }
+
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const projectCards = document.querySelectorAll('.project-card');
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          filterBtns.forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          const filter = btn.getAttribute('data-filter');
+          projectCards.forEach((card) => {
+            const cat = card.getAttribute('data-category');
+            card.classList.toggle('hidden', filter !== 'all' && cat !== filter);
+          });
+        });
+      });
+
+      document.querySelectorAll('.copy-btn[data-copy]').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const val = btn.getAttribute('data-copy');
+          if (!val || !navigator.clipboard) return;
+          try {
+            await navigator.clipboard.writeText(val);
+            const orig = btn.textContent;
+            btn.textContent = 'Copied!';
+            setTimeout(() => { btn.textContent = orig; }, 1600);
+          } catch (_) {}
+        });
+      });
+    });
+  </script>
 </body>
 </html>
