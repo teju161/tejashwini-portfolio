@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>G Tejashwini | Software &amp; AI/ML Engineer Portfolio</title>
-  <meta name="description" content="Portfolio of G Tejashwini — Final-year Computer Science Engineering (Artificial Intelligence) student at Ballari Institute of Technology and Management. Core stack: Python, SQL, HTML, CSS, AWS, GitHub." />
-  <meta name="keywords" content="G Tejashwini, Computer Science Engineering, Artificial Intelligence, Software Engineer, Data Analytics, Python, HTML, CSS, SQL, AWS, GitHub" />
+  <meta name="description" content="Portfolio of G Tejashwini — Final-year Computer Science Engineering (Artificial Intelligence) student at Ballari Institute of Technology and Management. Skilled in Python, SQL, HTML, CSS, AWS, and GitHub." />
+  <meta name="keywords" content="G Tejashwini, Computer Science Engineering, Artificial Intelligence, Software Engineer, AI/ML Engineer, Data Analytics, Python, HTML, CSS, SQL, AWS, GitHub, AWS Certified Cloud Practitioner, CLF-C02" />
   <meta name="author" content="G Tejashwini" />
 
   <!-- Typography -->
@@ -367,6 +367,16 @@
       color: var(--text-muted);
     }
 
+    .verified-chip {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--success);
+      background: rgba(16, 185, 129, 0.14);
+      padding: 0.22rem 0.6rem;
+      border-radius: 6px;
+    }
+
     .snapshot-list {
       display: flex;
       flex-direction: column;
@@ -418,6 +428,12 @@
       text-align: center;
       max-width: 680px;
       margin: 0 auto 2.85rem;
+    }
+
+    .section-head.left {
+      text-align: left;
+      margin-left: 0;
+      margin-bottom: 1.75rem;
     }
 
     .section-head.row-head {
@@ -584,6 +600,13 @@
       color: var(--text-main);
     }
 
+    .project-actions {
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.1rem;
+    }
+
     .tech-footer {
       padding-top: 1.1rem;
       border-top: 1px solid var(--border);
@@ -615,6 +638,211 @@
       border-radius: 6px;
     }
 
+    .split-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 2.25rem;
+    }
+
+    .record-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .record-card {
+      padding: 1.35rem 1.5rem;
+    }
+
+    .record-card.accent-border {
+      border-left: 4px solid var(--primary);
+    }
+
+    .record-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.75rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .record-top h3 {
+      font-size: 1.03rem;
+      font-weight: 600;
+    }
+
+    .record-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--primary);
+      background: rgba(59, 130, 246, 0.14);
+      padding: 0.2rem 0.55rem;
+      border-radius: 5px;
+      white-space: nowrap;
+    }
+
+    .record-org {
+      font-size: 0.91rem;
+      color: var(--text-muted);
+    }
+
+    .edu-stack {
+      max-width: 880px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+    }
+
+    .edu-subgrid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.15rem;
+    }
+
+    .edu-box {
+      padding: 2rem;
+      border-radius: var(--radius-lg);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .edu-box.edu-compact {
+      padding: 1.45rem 1.65rem;
+      border-radius: var(--radius);
+    }
+
+    .edu-info h3 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 0.35rem;
+    }
+
+    .edu-box.edu-compact .edu-info h3 {
+      font-size: 1.03rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .edu-college {
+      color: var(--text-body);
+      font-size: 0.96rem;
+    }
+
+    .edu-box.edu-compact .edu-college {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .edu-stats {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 0.45rem;
+    }
+
+    .edu-year {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .edu-grade {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--success);
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.32);
+      padding: 0.28rem 0.78rem;
+      border-radius: 7px;
+    }
+
+    .contact-panel {
+      padding: 2.75rem 2.25rem;
+      border-radius: var(--radius-lg);
+      text-align: center;
+    }
+
+    .contact-sub {
+      max-width: 580px;
+      margin: 0.4rem auto 2.25rem;
+      color: var(--text-body);
+    }
+
+    .contact-cards {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 2rem;
+    }
+
+    .contact-tile {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.35rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .tile-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .tile-value {
+      font-weight: 600;
+      font-size: 0.93rem;
+      word-break: break-all;
+    }
+
+    .tile-value:hover {
+      color: var(--primary);
+    }
+
+    .copy-btn {
+      margin-top: 0.3rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.34rem 0.8rem;
+      border-radius: 6px;
+      background: rgba(59, 130, 246, 0.14);
+      color: var(--primary);
+      border: 1px solid rgba(59, 130, 246, 0.32);
+      cursor: pointer;
+    }
+
+    .resume-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.25rem;
+      text-align: left;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.35rem 1.75rem;
+      flex-wrap: wrap;
+    }
+
+    .resume-bar-text strong {
+      display: block;
+      font-size: 1rem;
+      margin-bottom: 0.15rem;
+    }
+
+    .resume-bar-text span {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
     .site-footer {
       border-top: 1px solid var(--border);
       padding: 1.65rem 0;
@@ -635,14 +863,17 @@
     }
 
     @media (max-width: 960px) {
-      .hero-layout {
+      .hero-layout, .split-grid {
         grid-template-columns: 1fr;
       }
       .skills-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
-      .projects-grid {
+      .projects-grid, .contact-cards, .edu-subgrid {
         grid-template-columns: 1fr;
+      }
+      .edu-stats {
+        align-items: flex-start;
       }
     }
 
@@ -682,8 +913,7 @@
     "telephone": "+91-8123096769",
     "url": "https://linkedin.com/in/g-tejashwini-77a753393",
     "sameAs": [
-      "https://linkedin.com/in/g-tejashwini-77a753393",
-      "https://github.com/teju161"
+      "https://linkedin.com/in/g-tejashwini-77a753393"
     ],
     "alumniOf": {
       "@type": "CollegeOrUniversity",
@@ -712,8 +942,10 @@
 
       <ul class="nav-links" id="navLinks">
         <li><a href="#summary" class="nav-link active">Summary</a></li>
-        <li><a href="#skills" class="nav-link">Core Stack</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
         <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
         <li><a href="#contact" class="nav-link">Contact</a></li>
         <li>
           <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch color theme" title="Toggle Light/Dark Mode">
@@ -745,7 +977,7 @@
           </p>
 
           <p class="hero-bio">
-            Final year CSE (AI) student with hands-on experience in <strong>software engineering, analytics, and cloud fundamentals</strong>. Core stack: <strong>Python, SQL, HTML, CSS, AWS, and GitHub</strong>.
+            Final year CSE (AI) student with hands-on experience in <strong>machine learning, deep learning, computer vision, and backend development</strong>. Proficient in <strong>Python, SQL, and AWS</strong>, having built a YOLO-based accident detection system and a CNN-based waste classification web application. Seeking an internship or Graduate Trainee role (software engineering, AI/ML, or data analytics).
           </p>
 
           <div class="hero-cta">
@@ -797,7 +1029,7 @@
             </div>
             <div class="snapshot-row">
               <dt>Core Stack</dt>
-              <dd>Python &middot; SQL &middot; HTML &middot; CSS &middot; AWS &middot; GitHub</dd>
+              <dd>Python, SQL, HTML, CSS, AWS, GitHub</dd>
             </div>
           </dl>
 
@@ -810,13 +1042,13 @@
       </div>
     </section>
 
-    <!-- Core Stack Section -->
+    <!-- Technical Skills Section -->
     <section class="section section-surface" id="skills" aria-labelledby="skills-heading">
       <div class="container">
         <div class="section-head">
-          <span class="section-tag">Core Stack</span>
-          <h2 id="skills-heading">Core Stack</h2>
-          <p>Foundational technologies for recruiter review and ATS keyword indexing.</p>
+          <span class="section-tag">Technical Skills</span>
+          <h2 id="skills-heading">Core Technologies &amp; Engineering Tools</h2>
+          <p>Categorized for rapid recruiter review and accurate Applicant Tracking System (ATS) keyword indexing.</p>
         </div>
 
         <div class="skills-grid">
@@ -842,32 +1074,35 @@
           <div>
             <span class="section-tag">Projects</span>
             <h2 id="projects-heading">Featured Engineering Projects</h2>
-            <p>Selected builds and live deployments.</p>
+            <p>End-to-end computer vision, deep learning, and backend web applications.</p>
           </div>
 
           <div class="filter-bar" role="group" aria-label="Filter projects by domain">
             <button type="button" class="filter-btn active" data-filter="all">All Projects</button>
+            <button type="button" class="filter-btn" data-filter="cv">Computer Vision</button>
+            <button type="button" class="filter-btn" data-filter="dl">Deep Learning</button>
             <button type="button" class="filter-btn" data-filter="analytics">Data Analytics</button>
-            <button type="button" class="filter-btn" data-filter="web">Web</button>
           </div>
         </div>
 
         <div class="projects-grid">
-          <article class="card project-card" data-category="analytics">
+          <!-- Project 1: ResQX -->
+          <article class="card project-card" data-category="cv">
             <div class="project-header">
-              <span class="project-badge">Data Analytics</span>
-              <span class="project-type">Live Dashboard</span>
+              <span class="project-badge">Major Project &bull; Team of 4</span>
+              <span class="project-type">Computer Vision &amp; Backend</span>
             </div>
 
-            <h3>E-Commerce Churn Leakage</h3>
+            <h3>ResQX: Smart Accident Detection and Rescue System</h3>
 
             <ul class="project-points">
-              <li>Analyzed customer drop-off and retention leakage using structured queries and interactive reporting.</li>
-              <li>Published live dashboard at <a href="https://teju161.github.io/ecommerce-churn-leakage/" target="_blank" rel="noopener noreferrer">teju161.github.io/ecommerce-churn-leakage</a>.</li>
+              <li>Developed an AI system that detects road accidents from live CCTV/webcam feeds and uploaded images and videos, using <strong>YOLO26</strong> for vehicle detection and classification and <strong>OpenCV</strong> for frame processing.</li>
+              <li>Implemented vehicle tracking across frames to flag collisions and abnormal movement, with a confidence score for each detection.</li>
+              <li>Built a <strong>FastAPI</strong> and <strong>SQLite</strong> backend with a web dashboard (login, image/video/live detection, incident history) and instant alerts with GPS location and map link.</li>
             </ul>
 
             <div class="tech-footer">
-              <span class="tech-label">Core Stack:</span>
+              <span class="tech-label">Tech Stack:</span>
               <div class="tech-chips">
                 <span>Python</span>
                 <span>SQL</span>
@@ -879,21 +1114,23 @@
             </div>
           </article>
 
-          <article class="card project-card" data-category="web">
+          <!-- Project 2: EcoVision -->
+          <article class="card project-card" data-category="dl">
             <div class="project-header">
-              <span class="project-badge">Portfolio</span>
-              <span class="project-type">GitHub Pages</span>
+              <span class="project-badge">AI Web Application</span>
+              <span class="project-type">Deep Learning &amp; Full-Stack</span>
             </div>
 
-            <h3>Tejashwini Portfolio</h3>
+            <h3>EcoVision: AI-Based Waste Classification System</h3>
 
             <ul class="project-points">
-              <li>Responsive personal portfolio showcasing projects, credentials, and resume access.</li>
-              <li>Published at <a href="https://teju161.github.io/tejashwini-portfolio/" target="_blank" rel="noopener noreferrer">teju161.github.io/tejashwini-portfolio</a>.</li>
+              <li>Built a web application that classifies uploaded waste images using a <strong>Convolutional Neural Network (CNN)</strong>.</li>
+              <li>Presented the predicted waste category with recyclability information and disposal recommendations.</li>
+              <li>Developed the <strong>Flask</strong> backend and <strong>HTML/CSS</strong> frontend, with <strong>SQLite</strong> storage for classification history.</li>
             </ul>
 
             <div class="tech-footer">
-              <span class="tech-label">Core Stack:</span>
+              <span class="tech-label">Tech Stack:</span>
               <div class="tech-chips">
                 <span>Python</span>
                 <span>SQL</span>
@@ -908,26 +1145,154 @@
       </div>
     </section>
 
-    <!-- Contact Section -->
-    <section class="section section-surface" id="contact">
+    <!-- Certifications & Hackathons Section -->
+    <section class="section section-surface" id="certifications" aria-labelledby="cert-heading">
       <div class="container">
         <div class="section-head">
-          <span class="section-tag">Contact</span>
-          <h2>Get in Touch</h2>
-          <p>Direct contact links for recruiters and hiring teams.</p>
+          <span class="section-tag">Credentials &amp; Hackathons</span>
+          <h2 id="cert-heading">Certifications &amp; Hackathons</h2>
+          <p>Verified cloud training, technical workshops, and competitive hackathons.</p>
         </div>
-        <p style="text-align:center;">
-          <a href="mailto:gondenurtejy2005@gmail.com">gondenurtejy2005@gmail.com</a> &bull;
-          <a href="https://github.com/teju161" target="_blank" rel="noopener noreferrer">GitHub</a> &bull;
-          <a href="https://linkedin.com/in/g-tejashwini-77a753393" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        </p>
+
+        <div class="split-grid">
+          <div>
+            <div class="section-head left">
+              <span class="section-tag">Certifications</span>
+              <h3>Credentials</h3>
+            </div>
+            <div class="record-list">
+              <article class="card record-card accent-border">
+                <div class="record-top">
+                  <h3>AWS Certified Cloud Practitioner (CLF-C02)</h3>
+                  <span class="record-tag">Certified</span>
+                </div>
+                <p class="record-org">Amazon Web Services</p>
+              </article>
+
+              <article class="card record-card">
+                <div class="record-top">
+                  <h3>AWS Academy Cloud Foundations</h3>
+                  <span class="record-tag">Completed</span>
+                </div>
+                <p class="record-org">AWS Academy</p>
+              </article>
+            </div>
+          </div>
+
+          <div>
+            <div class="section-head left">
+              <span class="section-tag">Hackathons</span>
+              <h3>Competitions</h3>
+            </div>
+            <div class="record-list">
+              <article class="card record-card accent-border">
+                <div class="record-top">
+                  <h3>National &amp; Inter-College Hackathons</h3>
+                  <span class="record-tag">Participant</span>
+                </div>
+                <p class="record-org">Team collaboration on applied AI and software prototypes</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education" aria-labelledby="edu-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Education</span>
+          <h2 id="edu-heading">Academic Background</h2>
+          <p>Undergraduate engineering coursework and academic standing.</p>
+        </div>
+
+        <div class="edu-stack">
+          <article class="card edu-box">
+            <div class="edu-info">
+              <h3>B.E. in Computer Science &amp; Engineering (Artificial Intelligence)</h3>
+              <p class="edu-college">Ballari Institute of Technology and Management</p>
+            </div>
+            <div class="edu-stats">
+              <span class="edu-year">Expected 2027</span>
+              <span class="edu-grade">CGPA: 7.82 / 10</span>
+            </div>
+          </article>
+
+          <div class="edu-subgrid">
+            <article class="card edu-box edu-compact">
+              <div class="edu-info">
+                <h3>Pre-University Education (Class XII)</h3>
+                <p class="edu-college">Science Stream</p>
+              </div>
+              <div class="edu-stats">
+                <span class="edu-grade">Completed</span>
+              </div>
+            </article>
+
+            <article class="card edu-box edu-compact">
+              <div class="edu-info">
+                <h3>Secondary Education (Class X)</h3>
+                <p class="edu-college">Board Examination</p>
+              </div>
+              <div class="edu-stats">
+                <span class="edu-grade">Completed</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-surface" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="card contact-panel">
+          <span class="section-tag">Contact</span>
+          <h2 id="contact-heading">Get in Touch</h2>
+          <p class="contact-sub">
+            Available for entry-level software engineering, cloud, and data analytics roles in Bengaluru and across India.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-tile">
+              <span class="tile-label">Email</span>
+              <a href="mailto:gondenurtejy2005@gmail.com" class="tile-value">gondenurtejy2005@gmail.com</a>
+              <button type="button" class="copy-btn" data-copy="gondenurtejy2005@gmail.com">Copy Email</button>
+            </div>
+
+            <div class="contact-tile">
+              <span class="tile-label">Phone</span>
+              <a href="tel:8123096769" class="tile-value">8123096769</a>
+              <button type="button" class="copy-btn" data-copy="8123096769">Copy Phone</button>
+            </div>
+
+            <div class="contact-tile">
+              <span class="tile-label">LinkedIn</span>
+              <a href="https://linkedin.com/in/g-tejashwini-77a753393" target="_blank" rel="noopener noreferrer" class="tile-value">
+                linkedin.com/in/g-tejashwini-77a753393
+              </a>
+              <button type="button" class="copy-btn" data-copy="https://linkedin.com/in/g-tejashwini-77a753393">Copy Link</button>
+            </div>
+          </div>
+
+          <div class="resume-bar">
+            <div class="resume-bar-text">
+              <strong>Resume (PDF)</strong>
+              <span>Updated candidate profile for recruiter review</span>
+            </div>
+            <a href="tejashwini_resume.pdf.pdf" download="G_Tejashwini_Resume.pdf" class="btn btn-primary">
+              Download Resume (PDF)
+            </a>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-flex">
-      <span>G Tejashwini &middot; Python &middot; SQL &middot; HTML &middot; CSS &middot; AWS &middot; GitHub</span>
+      <span>&copy; 2026 G Tejashwini</span>
       <a href="#top" class="top-link">Back to top &uarr;</a>
     </div>
   </footer>
@@ -942,6 +1307,7 @@
           root.setAttribute('data-theme', next);
         });
       }
+
       const navToggle = document.getElementById('navToggle');
       const navLinks = document.getElementById('navLinks');
       if (navToggle && navLinks) {
@@ -950,6 +1316,7 @@
           navToggle.setAttribute('aria-expanded', String(open));
         });
       }
+
       const filterBtns = document.querySelectorAll('.filter-btn');
       const cards = document.querySelectorAll('.project-card');
       filterBtns.forEach((btn) => {
@@ -961,6 +1328,19 @@
             const cat = card.getAttribute('data-category');
             card.classList.toggle('hidden', filter !== 'all' && cat !== filter);
           });
+        });
+      });
+
+      document.querySelectorAll('.copy-btn').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const val = btn.getAttribute('data-copy');
+          if (!val) return;
+          try {
+            await navigator.clipboard.writeText(val);
+            const prev = btn.textContent;
+            btn.textContent = 'Copied';
+            setTimeout(() => { btn.textContent = prev; }, 1400);
+          } catch (_) {}
         });
       });
     })();
