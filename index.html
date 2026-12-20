@@ -367,16 +367,6 @@
       color: var(--text-muted);
     }
 
-    .verified-chip {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.72rem;
-      font-weight: 600;
-      color: var(--success);
-      background: rgba(16, 185, 129, 0.14);
-      padding: 0.22rem 0.6rem;
-      border-radius: 6px;
-    }
-
     .snapshot-list {
       display: flex;
       flex-direction: column;
@@ -481,38 +471,6 @@
       border-color: var(--border-strong);
     }
 
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 1.35rem;
-    }
-
-    .skill-box {
-      padding: 1.5rem;
-    }
-
-    .skill-box h3 {
-      font-size: 1.02rem;
-      font-weight: 600;
-      margin-bottom: 0.95rem;
-    }
-
-    .pill-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-    }
-
-    .pill-list li {
-      font-size: 0.85rem;
-      font-weight: 500;
-      color: var(--text-body);
-      background: var(--bg);
-      border: 1px solid var(--border);
-      padding: 0.34rem 0.75rem;
-      border-radius: 7px;
-    }
-
     .filter-bar {
       display: flex;
       gap: 0.5rem;
@@ -598,13 +556,6 @@
 
     .project-points strong {
       color: var(--text-main);
-    }
-
-    .project-actions {
-      display: flex;
-      gap: 0.6rem;
-      flex-wrap: wrap;
-      margin-bottom: 1.1rem;
     }
 
     .tech-footer {
@@ -866,9 +817,6 @@
       .hero-layout, .split-grid {
         grid-template-columns: 1fr;
       }
-      .skills-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
       .projects-grid, .contact-cards, .edu-subgrid {
         grid-template-columns: 1fr;
       }
@@ -896,9 +844,6 @@
       .nav-links.open {
         display: flex;
       }
-      .skills-grid {
-        grid-template-columns: 1fr;
-      }
     }
   </style>
 
@@ -913,7 +858,8 @@
     "telephone": "+91-8123096769",
     "url": "https://linkedin.com/in/g-tejashwini-77a753393",
     "sameAs": [
-      "https://linkedin.com/in/g-tejashwini-77a753393"
+      "https://linkedin.com/in/g-tejashwini-77a753393",
+      "https://github.com/teju161"
     ],
     "alumniOf": {
       "@type": "CollegeOrUniversity",
@@ -942,7 +888,6 @@
 
       <ul class="nav-links" id="navLinks">
         <li><a href="#summary" class="nav-link active">Summary</a></li>
-        <li><a href="#skills" class="nav-link">Skills</a></li>
         <li><a href="#projects" class="nav-link">Projects</a></li>
         <li><a href="#certifications" class="nav-link">Certifications</a></li>
         <li><a href="#education" class="nav-link">Education</a></li>
@@ -1042,33 +987,8 @@
       </div>
     </section>
 
-    <!-- Technical Skills Section -->
-    <section class="section section-surface" id="skills" aria-labelledby="skills-heading">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-tag">Technical Skills</span>
-          <h2 id="skills-heading">Core Technologies &amp; Engineering Tools</h2>
-          <p>Categorized for rapid recruiter review and accurate Applicant Tracking System (ATS) keyword indexing.</p>
-        </div>
-
-        <div class="skills-grid">
-          <article class="card skill-box">
-            <h3>Core Stack</h3>
-            <ul class="pill-list">
-              <li>Python</li>
-              <li>SQL</li>
-              <li>HTML</li>
-              <li>CSS</li>
-              <li>AWS</li>
-              <li>GitHub</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <!-- Featured Projects Section -->
-    <section class="section" id="projects" aria-labelledby="projects-heading">
+    <section class="section section-surface" id="projects" aria-labelledby="projects-heading">
       <div class="container">
         <div class="section-head row-head">
           <div>
@@ -1102,7 +1022,7 @@
             </ul>
 
             <div class="tech-footer">
-              <span class="tech-label">Tech Stack:</span>
+              <span class="tech-label">Core Stack:</span>
               <div class="tech-chips">
                 <span>Python</span>
                 <span>SQL</span>
@@ -1130,7 +1050,34 @@
             </ul>
 
             <div class="tech-footer">
-              <span class="tech-label">Tech Stack:</span>
+              <span class="tech-label">Core Stack:</span>
+              <div class="tech-chips">
+                <span>Python</span>
+                <span>SQL</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>AWS</span>
+                <span>GitHub</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: E-Commerce Churn Leakage -->
+          <article class="card project-card" data-category="analytics">
+            <div class="project-header">
+              <span class="project-badge">Data Analytics</span>
+              <span class="project-type">Live Dashboard</span>
+            </div>
+
+            <h3>E-Commerce Churn Leakage</h3>
+
+            <ul class="project-points">
+              <li>Analyzed customer drop-off and retention leakage using structured queries and interactive reporting.</li>
+              <li>Published live dashboard at <a href="https://teju161.github.io/ecommerce-churn-leakage/" target="_blank" rel="noopener noreferrer">teju161.github.io/ecommerce-churn-leakage</a>.</li>
+            </ul>
+
+            <div class="tech-footer">
+              <span class="tech-label">Core Stack:</span>
               <div class="tech-chips">
                 <span>Python</span>
                 <span>SQL</span>
@@ -1146,7 +1093,7 @@
     </section>
 
     <!-- Certifications & Hackathons Section -->
-    <section class="section section-surface" id="certifications" aria-labelledby="cert-heading">
+    <section class="section" id="certifications" aria-labelledby="cert-heading">
       <div class="container">
         <div class="section-head">
           <span class="section-tag">Credentials &amp; Hackathons</span>
@@ -1199,7 +1146,7 @@
     </section>
 
     <!-- Education Section -->
-    <section class="section" id="education" aria-labelledby="edu-heading">
+    <section class="section section-surface" id="education" aria-labelledby="edu-heading">
       <div class="container">
         <div class="section-head">
           <span class="section-tag">Education</span>
@@ -1226,7 +1173,7 @@
                 <p class="edu-college">Science Stream</p>
               </div>
               <div class="edu-stats">
-                <span class="edu-grade">Completed</span>
+                <span class="edu-grade">85%</span>
               </div>
             </article>
 
@@ -1236,7 +1183,7 @@
                 <p class="edu-college">Board Examination</p>
               </div>
               <div class="edu-stats">
-                <span class="edu-grade">Completed</span>
+                <span class="edu-grade">94.72%</span>
               </div>
             </article>
           </div>
@@ -1245,7 +1192,7 @@
     </section>
 
     <!-- Contact Section -->
-    <section class="section section-surface" id="contact" aria-labelledby="contact-heading">
+    <section class="section" id="contact" aria-labelledby="contact-heading">
       <div class="container">
         <div class="card contact-panel">
           <span class="section-tag">Contact</span>
