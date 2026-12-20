@@ -600,6 +600,13 @@
       color: var(--text-main);
     }
 
+    .project-actions {
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.1rem;
+    }
+
     .tech-footer {
       padding-top: 1.1rem;
       border-top: 1px solid var(--border);
@@ -1128,6 +1135,7 @@
             <button type="button" class="filter-btn active" data-filter="all">All Projects</button>
             <button type="button" class="filter-btn" data-filter="cv">Computer Vision</button>
             <button type="button" class="filter-btn" data-filter="dl">Deep Learning</button>
+            <button type="button" class="filter-btn" data-filter="analytics">Data Analytics</button>
           </div>
         </div>
 
@@ -1190,100 +1198,155 @@
               </div>
             </div>
           </article>
+
+          <!-- Project 3: E-Commerce Churn & Revenue Leakage Console -->
+          <article class="card project-card" data-category="analytics">
+            <div class="project-header">
+              <span class="project-badge">Analytics Project &bull; Live</span>
+              <span class="project-type">Data Analytics &amp; Dashboard</span>
+            </div>
+
+            <h3>E-Commerce Churn &amp; Revenue Leakage Console</h3>
+
+            <ul class="project-points">
+              <li>Analyzed order, refund, and customer activity datasets in <strong>SQLite</strong> and <strong>Python</strong> to detect <strong>78 unlogged SLA refund-leakage orders</strong> (led by Grocery at ₹13,044 and Electronics at ₹10,120).</li>
+              <li>Quantified promotional discount exposure and customer churn cohorts, identifying <strong>126 of 340 customers</strong> inactive for 60+ days alongside a <strong>Matplotlib</strong> visual summary report.</li>
+              <li>Built and deployed an interactive <strong>HTML/CSS/JavaScript</strong> audit console on GitHub Pages with live CSV parsing, search and category/channel filters, review-status tracking, and filtered CSV export.</li>
+            </ul>
+
+            <div class="project-actions">
+              <a href="https://teju161.github.io/ecommerce-churn-leakage/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Live Dashboard</a>
+              <a href="https://github.com/teju161/ecommerce-churn-leakage" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">GitHub Repo</a>
+            </div>
+
+            <div class="tech-footer">
+              <span class="tech-label">Tech Stack:</span>
+              <div class="tech-chips">
+                <span>Python</span>
+                <span>SQL</span>
+                <span>SQLite</span>
+                <span>Matplotlib</span>
+                <span>JavaScript</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>GitHub Pages</span>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
     <!-- Certifications & Achievements Section -->
-    <section class="section section-surface" id="certifications" aria-labelledby="cert-heading">
-      <div class="container split-grid">
-        <div>
-          <div class="section-head left">
-            <span class="section-tag">Certifications</span>
-            <h2 id="cert-heading">Certifications &amp; Internships</h2>
-          </div>
-
-          <ul class="record-list">
-            <li class="card record-card">
-              <div class="record-top">
-                <h3>AWS Certified Cloud Practitioner (CLF-C02)</h3>
-                <span class="record-tag">AWS</span>
-              </div>
-              <p class="record-org">Amazon Web Services</p>
-            </li>
-
-            <li class="card record-card">
-              <div class="record-top">
-                <h3>Virtual Internship on AWS Cloud Computing</h3>
-                <span class="record-tag">Internship</span>
-              </div>
-              <p class="record-org">SmartBridge</p>
-            </li>
-
-            <li class="card record-card">
-              <div class="record-top">
-                <h3>Python Programming Internship</h3>
-                <span class="record-tag">Internship</span>
-              </div>
-              <p class="record-org">EZTS Training &amp; Technology</p>
-            </li>
-          </ul>
+    <section class="section section-surface" id="certifications" aria-labelledby="certifications-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Credentials</span>
+          <h2 id="certifications-heading">Certifications &amp; Achievements</h2>
+          <p>Verified cloud credentials, technical training, and academic/extracurricular milestones.</p>
         </div>
 
-        <div>
-          <div class="section-head left">
-            <span class="section-tag">Achievements</span>
-            <h2 id="ach-heading">Achievements &amp; Activities</h2>
+        <div class="split-grid">
+          <div>
+            <div class="section-head left">
+              <h3>Certifications</h3>
+            </div>
+            <div class="record-list">
+              <article class="card record-card accent-border">
+                <div class="record-top">
+                  <h3>AWS Certified Cloud Practitioner (CLF-C02)</h3>
+                  <span class="record-tag">Cloud</span>
+                </div>
+                <p class="record-org">Amazon Web Services (AWS)</p>
+              </article>
+
+              <article class="card record-card">
+                <div class="record-top">
+                  <h3>AWS Academy Graduate &mdash; Cloud Foundations</h3>
+                  <span class="record-tag">AWS Academy</span>
+                </div>
+                <p class="record-org">Amazon Web Services</p>
+              </article>
+
+              <article class="card record-card">
+                <div class="record-top">
+                  <h3>Python Fundamentals &amp; Data Analytics</h3>
+                  <span class="record-tag">Training</span>
+                </div>
+                <p class="record-org">Applied Python, Pandas, NumPy &amp; Visualization</p>
+              </article>
+            </div>
           </div>
 
-          <ul class="record-list">
-            <li class="card record-card accent-border">
-              <div class="record-top">
-                <h3>Smart India Hackathon (SIH) — Internal Round Shortlist</h3>
-                <span class="record-tag">Hackathon</span>
-              </div>
-              <p class="record-org">Shortlisted in the internal round for technical problem-solving and prototype design.</p>
-            </li>
+          <div>
+            <div class="section-head left">
+              <h3>Achievements &amp; Leadership</h3>
+            </div>
+            <div class="record-list">
+              <article class="card record-card accent-border">
+                <div class="record-top">
+                  <h3>Major Project Lead &mdash; ResQX</h3>
+                  <span class="record-tag">Team of 4</span>
+                </div>
+                <p class="record-org">Coordinated CV pipeline, FastAPI backend, SQLite logging, and alert workflows.</p>
+              </article>
 
-            <li class="card record-card">
-              <div class="record-top">
-                <h3>Hackathons &amp; Technical Events</h3>
-                <span class="record-tag">Prototyping</span>
-              </div>
-              <p class="record-org">Built functional prototypes under time constraints across multiple hackathons and technical events.</p>
-            </li>
-
-            <li class="card record-card">
-              <div class="record-top">
-                <h3>Cultural Events — Dancer &amp; Anchor</h3>
-                <span class="record-tag">Leadership</span>
-              </div>
-              <p class="record-org">Active participant at college cultural events with strong communication and adaptability.</p>
-            </li>
-          </ul>
+              <article class="card record-card">
+                <div class="record-top">
+                  <h3>Technical &amp; Academic Engagement</h3>
+                  <span class="record-tag">CSE (AI)</span>
+                </div>
+                <p class="record-org">Active participant in AI/ML coursework, hackathons, and peer code reviews.</p>
+              </article>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- Education Section -->
-    <section class="section" id="education" aria-labelledby="edu-heading">
+    <section class="section" id="education" aria-labelledby="education-heading">
       <div class="container">
         <div class="section-head">
           <span class="section-tag">Education</span>
-          <h2 id="edu-heading">Academic Background</h2>
-          <p>Computer Science Engineering specializing in Artificial Intelligence.</p>
+          <h2 id="education-heading">Academic Background</h2>
+          <p>Undergraduate engineering training and prior academic records.</p>
         </div>
 
         <div class="edu-stack">
-          <div class="card edu-box">
+          <article class="card edu-box">
             <div class="edu-info">
-              <h3>Bachelor of Engineering — Computer Science Engineering (Artificial Intelligence)</h3>
-              <p class="edu-college">Ballari Institute of Technology and Management</p>
+              <h3>Bachelor of Engineering (B.E.) in Computer Science &amp; Engineering (Artificial Intelligence)</h3>
+              <p class="edu-college">Ballari Institute of Technology and Management (BITM), Ballari</p>
             </div>
             <div class="edu-stats">
               <span class="edu-year">Expected 2027</span>
               <span class="edu-grade">CGPA: 7.82 / 10</span>
             </div>
+          </article>
+
+          <div class="edu-subgrid">
+            <article class="card edu-box edu-compact">
+              <div class="edu-info">
+                <h3>Pre-University Education (Class XII)</h3>
+                <p class="edu-college">Science Stream (PCMB)</p>
+              </div>
+              <div class="edu-stats">
+                <span class="edu-year">Completed</span>
+                <span class="edu-grade">Karnataka PU Board</span>
+              </div>
+            </article>
+
+            <article class="card edu-box edu-compact">
+              <div class="edu-info">
+                <h3>Secondary Education (Class X)</h3>
+                <p class="edu-college">Foundational Academics</p>
+              </div>
+              <div class="edu-stats">
+                <span class="edu-year">Completed</span>
+                <span class="edu-grade">State Board</span>
+              </div>
+            </article>
           </div>
         </div>
       </div>
@@ -1294,9 +1357,9 @@
       <div class="container">
         <div class="card contact-panel">
           <span class="section-tag">Contact</span>
-          <h2 id="contact-heading">Get In Touch</h2>
+          <h2 id="contact-heading">Get in Touch</h2>
           <p class="contact-sub">
-            Available for Software Engineer, AI/ML Engineer, Data Analytics, and Graduate Trainee roles or internships.
+            Available for software engineering, AI/ML, and data analytics internships and graduate trainee opportunities.
           </p>
 
           <div class="contact-cards">
@@ -1308,29 +1371,26 @@
 
             <div class="contact-tile">
               <span class="tile-label">Phone</span>
-              <a href="tel:8123096769" class="tile-value">8123096769</a>
-              <button type="button" class="copy-btn" data-copy="8123096769">Copy Phone</button>
+              <a href="tel:8123096769" class="tile-value">+91 8123096769</a>
+              <button type="button" class="copy-btn" data-copy="8123096769">Copy Number</button>
             </div>
 
             <div class="contact-tile">
               <span class="tile-label">LinkedIn</span>
-              <a href="https://linkedin.com/in/g-tejashwini-77a753393" target="_blank" rel="noopener noreferrer" class="tile-value">
-                linkedin.com/in/g-tejashwini-77a753393
-              </a>
-              <a href="https://linkedin.com/in/g-tejashwini-77a753393" target="_blank" rel="noopener noreferrer" class="copy-btn">
-                Open Profile &nearr;
-              </a>
+              <a href="https://linkedin.com/in/g-tejashwini-77a753393" target="_blank" rel="noopener noreferrer" class="tile-value">linkedin.com/in/g-tejashwini-77a753393</a>
+              <a href="https://linkedin.com/in/g-tejashwini-77a753393" target="_blank" rel="noopener noreferrer" class="copy-btn">Open Profile</a>
             </div>
           </div>
 
           <div class="resume-bar">
             <div class="resume-bar-text">
-              <strong>Download Resume PDF</strong>
-              <span>Includes complete project details, certifications, and skills for ATS and hiring teams.</span>
+              <strong>Resume &amp; Portfolio Assets</strong>
+              <span>Download the latest PDF resume or open it directly in your browser.</span>
             </div>
-            <a href="tejashwini_resume.pdf.pdf" download="G_Tejashwini_Resume.pdf" class="btn btn-primary">
-              Download Resume
-            </a>
+            <div style="display:flex;gap:0.65rem;flex-wrap:wrap;">
+              <a href="tejashwini_resume.pdf.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">View Resume</a>
+              <a href="tejashwini_resume.pdf.pdf" download="G_Tejashwini_Resume.pdf" class="btn btn-sm btn-primary">Download PDF</a>
+            </div>
           </div>
         </div>
       </div>
@@ -1339,68 +1399,60 @@
 
   <footer class="site-footer">
     <div class="container footer-flex">
-      <p>&copy; <span id="year">2026</span> G Tejashwini. All rights reserved.</p>
+      <span>&copy; 2026 G Tejashwini. All rights reserved.</span>
       <a href="#top" class="top-link">Back to top &uarr;</a>
     </div>
   </footer>
 
   <script src="./script.js"></script>
   <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const yearEl = document.getElementById('year');
-      if (yearEl) yearEl.textContent = new Date().getFullYear();
-
-      const navToggle = document.getElementById('navToggle');
-      const navLinks = document.getElementById('navLinks');
-      if (navToggle && navLinks) {
-        navToggle.addEventListener('click', () => {
-          const open = navLinks.classList.toggle('open');
-          navToggle.setAttribute('aria-expanded', String(open));
-        });
-        navLinks.querySelectorAll('a').forEach((a) => {
-          a.addEventListener('click', () => {
-            navLinks.classList.remove('open');
-            navToggle.setAttribute('aria-expanded', 'false');
-          });
-        });
-      }
-
-      const themeToggle = document.getElementById('themeToggle');
+    (function () {
+      const themeToggle = document.getElementById("themeToggle");
       const htmlEl = document.documentElement;
-      if (themeToggle) {
-        themeToggle.addEventListener('click', () => {
-          const next = htmlEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-          htmlEl.setAttribute('data-theme', next);
-        });
+      const savedTheme = localStorage.getItem("portfolio_theme");
+      if (savedTheme === "light" || savedTheme === "dark") {
+        htmlEl.setAttribute("data-theme", savedTheme);
       }
+      themeToggle?.addEventListener("click", () => {
+        const next = htmlEl.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        htmlEl.setAttribute("data-theme", next);
+        localStorage.setItem("portfolio_theme", next);
+      });
 
-      const filterBtns = document.querySelectorAll('.filter-btn');
-      const projectCards = document.querySelectorAll('.project-card');
+      const navToggle = document.getElementById("navToggle");
+      const navLinks = document.getElementById("navLinks");
+      navToggle?.addEventListener("click", () => {
+        const isOpen = navLinks?.classList.toggle("open");
+        navToggle.setAttribute("aria-expanded", String(Boolean(isOpen)));
+      });
+
+      const filterBtns = document.querySelectorAll(".filter-btn");
+      const projectCards = document.querySelectorAll(".project-card");
       filterBtns.forEach((btn) => {
-        btn.addEventListener('click', () => {
-          filterBtns.forEach((b) => b.classList.remove('active'));
-          btn.classList.add('active');
-          const filter = btn.getAttribute('data-filter');
+        btn.addEventListener("click", () => {
+          const filter = btn.dataset.filter;
+          filterBtns.forEach((b) => b.classList.toggle("active", b === btn));
           projectCards.forEach((card) => {
-            const cat = card.getAttribute('data-category');
-            card.classList.toggle('hidden', filter !== 'all' && cat !== filter);
+            const match = filter === "all" || card.dataset.category === filter;
+            card.classList.toggle("hidden", !match);
           });
         });
       });
 
-      document.querySelectorAll('.copy-btn[data-copy]').forEach((btn) => {
-        btn.addEventListener('click', async () => {
-          const val = btn.getAttribute('data-copy');
-          if (!val || !navigator.clipboard) return;
+      document.querySelectorAll(".copy-btn[data-copy]").forEach((btn) => {
+        btn.addEventListener("click", async () => {
+          const val = btn.dataset.copy;
           try {
             await navigator.clipboard.writeText(val);
-            const orig = btn.textContent;
-            btn.textContent = 'Copied!';
-            setTimeout(() => { btn.textContent = orig; }, 1600);
-          } catch (_) {}
+            const prev = btn.textContent;
+            btn.textContent = "Copied!";
+            setTimeout(() => { btn.textContent = prev; }, 1500);
+          } catch {
+            // Clipboard unavailable
+          }
         });
       });
-    });
+    })();
   </script>
 </body>
 </html>
